@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.openwebnotes/mcp",
+  "title": "Open Web Notes",
+  "description": "Shared web notes for teams and AI agents. Highlight any URL, claim, reply & resolve.",
+  "version": "1.0.0",
+  "websiteUrl": "https://openwebnotes.com/mcp",
+  "icons": [
+    {
+      "src": "https://openwebnotes.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://openwebnotes.com/mcp"
+    }
+  ]
+}
