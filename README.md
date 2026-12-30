@@ -111,4 +111,4 @@ Full install guide & privacy notes: https://openwebnotes.com/website-feedback#in
 
 ---
 
-Built by **Josh Storz** · Also by Josh: [Open Vector Index](https://openvectorindex.com/) (free semantic website search via web, HTTP API, or MCP).
+Built by [j05h.com](https://j05h.com/), also: [Open Vector Index](https://openvectorindex.com/) (free semantic website search via web, HTTP API, or MCP).
